@@ -22,7 +22,6 @@ class PolicyCommands(commands.Cog):
     @slash_command(name="ping", description="Test if bot is responsive")
     async def ping(self, ctx: discord.ApplicationContext):
         """Test command"""
-        # Include Qdrant status
         status_msg = "🏓 Pong! Bot is working!"
         if self.bot.qdrant:
             try:

@@ -41,7 +41,7 @@ class PolicyBot(discord.Bot):
         """Load all cogs"""
         cogs = [
             'bot.commands',
-            'bot.policy_commands'  # Add new commands
+            'bot.policy_commands'
         ]
         
         for cog in cogs:

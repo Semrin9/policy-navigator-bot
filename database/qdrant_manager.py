@@ -48,7 +48,6 @@ class QdrantManager:
                 
         except Exception as e:
             logger.error(f"Error ensuring collection: {e}")
-            # If Qdrant is not available, we'll handle gracefully
             logger.warning("Running without Qdrant - search will be limited")
     
     async def add_document(self, document: Dict) -> List[str]:
