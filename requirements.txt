@@ -1,0 +1,24 @@
+# Utilities
+py-cord==2.6.1
+python-dotenv==1.0.0
+aiohttp
+
+# Document processing
+pypdf2==3.0.1
+python-docx==1.1.0
+pandas
+
+# Text processing
+tiktoken
+langchain-text-splitters==0.3.0
+
+# Vector database
+qdrant-client
+numpy
+
+# Embeddings
+openai # We'll use OpenAI for embeddings initially, then switch to AIxplain
+sentence-transformers # Alternative free option
+
+# AIxplain
+aixplain>=0.2.0

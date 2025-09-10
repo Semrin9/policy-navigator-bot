@@ -1,0 +1,329 @@
+{
+    "expiry": 1757523404.0062816,
+    "data": {
+        "68bf28dc6e7528eb1aa807ee": {
+            "id": "68bf28dc6e7528eb1aa807ee",
+            "name": "Team Knowledge Repository",
+            "description": "Centralized repository for government policies, regulations, and compliance documents with searchable metadata",
+            "supplier": {
+                "id": 1,
+                "name": "aiXplain",
+                "code": "aixplain"
+            },
+            "version": "airv2-prod-55853-teamknowledgerepository",
+            "license": null,
+            "privacy": {
+                "_value_": "Private",
+                "_name_": "PRIVATE",
+                "__objclass__": "{'_generate_next_value_': <staticmethod(<function Enum._generate_next_value_ at 0x000001E778F4B9C0>)>, '__module__': 'aixplain.enums.privacy', '__firstlineno__': 27, '__doc__': 'Enumeration of possible privacy levels.\\n\\nThis enum defines the different levels of privacy that can be associated with\\nan asset or resource, including public, private, and restricted privacy levels.\\n\\nAttributes:\\n    PUBLIC (str): Public privacy level.\\n    PRIVATE (str): Private privacy level.\\n    RESTRICTED (str): Restricted privacy level.\\n', '__static_attributes__': (), '_new_member_': <built-in method __new__ of type object at 0x00007FFC85089700>, '_use_args_': False, '_member_names_': ['PUBLIC', 'PRIVATE', 'RESTRICTED'], '_member_map_': {'PUBLIC': <Privacy.PUBLIC: 'Public'>, 'PRIVATE': <Privacy.PRIVATE: 'Private'>, 'RESTRICTED': <Privacy.RESTRICTED: 'Restricted'>}, '_value2member_map_': {'Public': <Privacy.PUBLIC: 'Public'>, 'Private': <Privacy.PRIVATE: 'Private'>, 'Restricted': <Privacy.RESTRICTED: 'Restricted'>}, '_hashable_values_': ['Public', 'Private', 'Restricted'], '_unhashable_values_': [], '_unhashable_values_map_': {}, '_member_type_': <class 'object'>, '_value_repr_': None, 'PUBLIC': <Privacy.PUBLIC: 'Public'>, 'PRIVATE': <Privacy.PRIVATE: 'Private'>, 'RESTRICTED': <Privacy.RESTRICTED: 'Restricted'>, '__new__': <function Enum.__new__ at 0x000001E778F4B740>}",
+                "_sort_order_": 1
+            },
+            "cost": {
+                "price": 1e-06,
+                "unitType": "CHAR",
+                "unitTypeScale": null
+            },
+            "api_key": "45bd19bdea3f11d7a90c24e3c3bf1abcc02fed76d59ab956bed717aaa707888f",
+            "additional_info": {
+                "code": "",
+                "parameters": {
+                    "action": [
+                        "search"
+                    ]
+                },
+                "inputs": [],
+                "temperature": null,
+                "attributes": [
+                    {
+                        "name": "embeddingmodel",
+                        "code": "6734c55df127847059324d9e"
+                    }
+                ]
+            },
+            "url": "https://models.aixplain.com/api/v1/execute",
+            "backend_url": "https://platform-api.aixplain.com",
+            "function": "search",
+            "is_subscribed": false,
+            "created_at": "2025-09-08 19:05:00.938000+00:00",
+            "input_params": {
+                "text": {
+                    "name": "Text",
+                    "code": "text",
+                    "required": true,
+                    "isFixed": false,
+                    "dataType": "text",
+                    "dataSubType": "text",
+                    "multipleValues": false,
+                    "defaultValues": []
+                }
+            },
+            "output_params": {
+                "data": {
+                    "name": "Text",
+                    "code": "data",
+                    "defaultValue": [],
+                    "dataType": "text"
+                }
+            },
+            "model_params": {
+                "action": {
+                    "required": false,
+                    "value": null
+                },
+                "data": {
+                    "required": true,
+                    "value": null
+                },
+                "dataType": {
+                    "required": true,
+                    "value": null
+                },
+                "payload": {
+                    "required": false,
+                    "value": null
+                },
+                "attributes": {
+                    "required": false,
+                    "value": null
+                },
+                "additional_params": {
+                    "required": false,
+                    "value": null
+                },
+                "filters": {
+                    "required": false,
+                    "value": null
+                },
+                "document_id": {
+                    "required": false,
+                    "value": null
+                }
+            },
+            "supports_streaming": null,
+            "function_type": {
+                "_value_": "search",
+                "_name_": "SEARCH",
+                "__objclass__": "{'_generate_next_value_': <staticmethod(<function Enum._generate_next_value_ at 0x000001E778F4B9C0>)>, '__module__': 'aixplain.enums.function_type', '__firstlineno__': 27, '__doc__': 'Enumeration of function types in the aiXplain system.\\n\\nThis enum defines the different types of functions and services available\\nin the system, including AI models, data processing utilities, and\\nintegration components.\\n\\nAttributes:\\n    AI (str): Artificial Intelligence function type.\\n    SEGMENTOR (str): Data segmentation function type.\\n    RECONSTRUCTOR (str): Data reconstruction function type.\\n    UTILITY (str): Utility function type.\\n    METRIC (str): Metric/evaluation function type.\\n    SEARCH (str): Search function type.\\n    INTEGRATION (str): Integration connector function type. # i.e. slack\\n    CONNECTION (str): Connection function type. # slack - action\\n    MCP_CONNECTION (str): MCP connection function type.\\n    MCPSERVER (str): MCP server is for on-prem solution. It should be treated like a model. # ONPREM_MCP_MODEL\\n', '__static_attributes__': (), '_new_member_': <built-in method __new__ of type object at 0x00007FFC85089700>, '_use_args_': False, '_member_names_': ['AI', 'SEGMENTOR', 'RECONSTRUCTOR', 'UTILITY', 'METRIC', 'SEARCH', 'INTEGRATION', 'CONNECTION', 'MCP_CONNECTION', 'MCPSERVER'], '_member_map_': {'AI': <FunctionType.AI: 'ai'>, 'SEGMENTOR': <FunctionType.SEGMENTOR: 'segmentor'>, 'RECONSTRUCTOR': <FunctionType.RECONSTRUCTOR: 'reconstructor'>, 'UTILITY': <FunctionType.UTILITY: 'utility'>, 'METRIC': <FunctionType.METRIC: 'metric'>, 'SEARCH': <FunctionType.SEARCH: 'search'>, 'INTEGRATION': <FunctionType.INTEGRATION: 'connector'>, 'CONNECTION': <FunctionType.CONNECTION: 'connection'>, 'MCP_CONNECTION': <FunctionType.MCP_CONNECTION: 'mcpconnection'>, 'MCPSERVER': <FunctionType.MCPSERVER: 'mcpserver'>}, '_value2member_map_': {'ai': <FunctionType.AI: 'ai'>, 'segmentor': <FunctionType.SEGMENTOR: 'segmentor'>, 'reconstructor': <FunctionType.RECONSTRUCTOR: 'reconstructor'>, 'utility': <FunctionType.UTILITY: 'utility'>, 'metric': <FunctionType.METRIC: 'metric'>, 'search': <FunctionType.SEARCH: 'search'>, 'connector': <FunctionType.INTEGRATION: 'connector'>, 'connection': <FunctionType.CONNECTION: 'connection'>, 'mcpconnection': <FunctionType.MCP_CONNECTION: 'mcpconnection'>, 'mcpserver': <FunctionType.MCPSERVER: 'mcpserver'>}, '_hashable_values_': ['ai', 'segmentor', 'reconstructor', 'utility', 'metric', 'search', 'connector', 'connection', 'mcpconnection', 'mcpserver'], '_unhashable_values_': [], '_unhashable_values_map_': {}, '_member_type_': <class 'object'>, '_value_repr_': None, 'AI': <FunctionType.AI: 'ai'>, 'SEGMENTOR': <FunctionType.SEGMENTOR: 'segmentor'>, 'RECONSTRUCTOR': <FunctionType.RECONSTRUCTOR: 'reconstructor'>, 'UTILITY': <FunctionType.UTILITY: 'utility'>, 'METRIC': <FunctionType.METRIC: 'metric'>, 'SEARCH': <FunctionType.SEARCH: 'search'>, 'INTEGRATION': <FunctionType.INTEGRATION: 'connector'>, 'CONNECTION': <FunctionType.CONNECTION: 'connection'>, 'MCP_CONNECTION': <FunctionType.MCP_CONNECTION: 'mcpconnection'>, 'MCPSERVER': <FunctionType.MCPSERVER: 'mcpserver'>, '__new__': <function Enum.__new__ at 0x000001E778F4B740>}",
+                "_sort_order_": 5
+            },
+            "status": "onboarded",
+            "embedding_model": "6734c55df127847059324d9e",
+            "embedding_size": 1536
+        },
+        "6646261c6eb563165658bbb1": {
+            "id": "6646261c6eb563165658bbb1",
+            "name": "GPT-4o",
+            "description": "Creates coherent and contextually relevant textual content based on prompts or certain parameters. Useful for chatbots, content creation, and data augmentation.",
+            "supplier": {
+                "id": 1777,
+                "name": "OpenAI",
+                "code": "openai"
+            },
+            "additional_info": {
+                "code": "",
+                "parameters": {
+                    "language": [
+                        "en"
+                    ],
+                    "temperature": [
+                        "0"
+                    ],
+                    "max_tokens": [
+                        "200"
+                    ],
+                    "history": [
+                        ""
+                    ]
+                }
+            },
+            "input_params": {
+                "text": {
+                    "name": "Text",
+                    "code": "text",
+                    "required": true,
+                    "isFixed": false,
+                    "dataType": "text",
+                    "dataSubType": "text",
+                    "multipleValues": false,
+                    "defaultValues": []
+                },
+                "temperature": {
+                    "name": "Temperature",
+                    "code": "temperature",
+                    "required": false,
+                    "isFixed": false,
+                    "dataType": "number",
+                    "dataSubType": "number",
+                    "multipleValues": false,
+                    "defaultValues": []
+                },
+                "prompt": {
+                    "name": "Prompt",
+                    "code": "prompt",
+                    "required": false,
+                    "isFixed": false,
+                    "dataType": "text",
+                    "dataSubType": "text",
+                    "multipleValues": false
+                },
+                "context": {
+                    "name": "Context",
+                    "code": "context",
+                    "required": false,
+                    "isFixed": false,
+                    "dataType": "text",
+                    "dataSubType": "text",
+                    "multipleValues": false
+                },
+                "language": {
+                    "name": "Language",
+                    "code": "language",
+                    "required": false,
+                    "isFixed": true,
+                    "dataType": "label",
+                    "dataSubType": "label",
+                    "multipleValues": false,
+                    "defaultValues": []
+                },
+                "script": {
+                    "name": "Script",
+                    "code": "script",
+                    "required": false,
+                    "isFixed": true,
+                    "dataType": "label",
+                    "dataSubType": "label",
+                    "multipleValues": false,
+                    "defaultValues": []
+                }
+            },
+            "output_params": {
+                "data": {
+                    "name": "Text",
+                    "code": "data",
+                    "defaultValue": [],
+                    "dataType": "text"
+                }
+            },
+            "model_params": {
+                "text": {
+                    "required": true,
+                    "value": null
+                },
+                "template": {
+                    "required": false,
+                    "value": null
+                },
+                "prompt": {
+                    "required": false,
+                    "value": null
+                },
+                "context": {
+                    "required": false,
+                    "value": null
+                },
+                "language": {
+                    "required": true,
+                    "value": null
+                },
+                "script": {
+                    "required": false,
+                    "value": null
+                },
+                "temperature": {
+                    "required": false,
+                    "value": null
+                },
+                "max_tokens": {
+                    "required": false,
+                    "value": null
+                },
+                "history": {
+                    "required": false,
+                    "value": null
+                }
+            },
+            "function": "text-generation",
+            "status": "onboarded"
+        },
+        "68bd864e2c12f9d53ce1f902": {
+            "id": "68bd864e2c12f9d53ce1f902",
+            "name": "PdfUrlExtractor",
+            "description": "Extracts all text from a PDF file using its URL.",
+            "supplier": {
+                "id": 1,
+                "name": "aiXplain",
+                "code": "aixplain"
+            },
+            "additional_info": {},
+            "input_params": {
+                "policy_number": {
+                    "name": "policy_number",
+                    "required": true,
+                    "isFixed": false,
+                    "values": [],
+                    "defaultValues": [],
+                    "availableOptions": [],
+                    "dataType": "text",
+                    "dataSubType": "text",
+                    "multipleValues": false
+                }
+            },
+            "output_params": {
+                "outputs": {
+                    "name": "Outputs",
+                    "code": "outputs",
+                    "defaultValue": [],
+                    "dataType": "text"
+                }
+            },
+            "model_params": {
+                "policy_number": {
+                    "required": true,
+                    "value": null
+                }
+            },
+            "function": "utilities",
+            "status": "onboarded"
+        },
+        "68be9a45def19d770c2622b9": {
+            "id": "68be9a45def19d770c2622b9",
+            "name": "PDFTextExtractor2",
+            "description": "Extracts all text from a PDF file using its URL.",
+            "supplier": {
+                "id": 1,
+                "name": "aiXplain",
+                "code": "aixplain"
+            },
+            "additional_info": {},
+            "input_params": {
+                "pdf_url": {
+                    "name": "pdf_url",
+                    "required": true,
+                    "isFixed": false,
+                    "values": [],
+                    "defaultValues": [],
+                    "availableOptions": [],
+                    "dataType": "text",
+                    "dataSubType": "text",
+                    "multipleValues": false
+                }
+            },
+            "output_params": {
+                "outputs": {
+                    "name": "Outputs",
+                    "code": "outputs",
+                    "defaultValue": [],
+                    "dataType": "text"
+                }
+            },
+            "model_params": {
+                "pdf_url": {
+                    "required": true,
+                    "value": null
+                }
+            },
+            "function": "utilities",
+            "status": "onboarded"
+        }
+    }
+}
