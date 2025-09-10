@@ -16,6 +16,10 @@ Policy Navigator Bot is an intelligent Discord bot that enables users to query a
 - **Semantic Search**: Vector-based document search for accurate results
 - **Session Management**: Maintains conversation context across queries
 
+### Recording:
+
+Link: https://drive.google.com/file/d/1cCuthhr0XoEfZu0Ji0EErCFxSLvmG6KA/view?usp=sharing
+
 ## 🏗️ Architecture
 
 ```
